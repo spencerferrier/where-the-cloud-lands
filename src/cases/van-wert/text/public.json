@@ -2,7 +2,7 @@
   "meta": {
     "note": "Wording for the Van Wert case in the public version, merged over src/text/public.json. Placeholders {fact_id} are filled from src/cases/van-wert/case.json.",
     "title": "Where the Cloud Lands · QTS Van Wert",
-    "search": "A scroll-driven 3D explainer in plain language that follows the QTS Van Wert data center campus in Ohio through six scale models on one table, from the fence out to the planet. Readers scroll through short cards, tap any number for its source and date, and open a list of key terms. Pale matte models with blue, orange and gold flow lines, like a newspaper scrollytelling piece."
+    "search": "A scroll-driven 3D explainer in plain language that follows the QTS Van Wert data center campus in Ohio through six scale models on one table, from the fence out to the planet. Readers scroll through short cards, tap any number for its source and date, and open a list of key terms. Pale matte models with blue, orange, and gold flow lines, like a newspaper scrollytelling piece."
   },
   "intro": {
     "eyebrow": "Where the Cloud Lands · QTS Van Wert, Ohio",
@@ -72,11 +72,11 @@
     "s4": {
       "kicker": "Close-up · one building, one rack · 1:50",
       "title": "Power becomes computing and heat",
-      "body": "Inside one building, electricity and cooling water meet chips and money. Computing is made like any product, from a recipe of power, water, materials, money, land and workers. At Van Wert the racks, the chips and the user are not disclosed, so everything inside is dashed or illustrative.",
+      "body": "Inside one building, electricity and cooling water meet chips and money. Computing is made like any product, from a recipe of power, water, materials, money, land, and workers. At Van Wert the racks, the chips, and the user are not disclosed, so everything inside is dashed or illustrative.",
       "callouts": {
         "rack": {
           "title": "Racks and chips",
-          "body": "Layout, count, type and origin not disclosed."
+          "body": "Layout, count, type, and origin not disclosed."
         },
         "power": {
           "title": "Power in",
@@ -171,7 +171,7 @@
       "callouts": {
         "commons": {
           "title": "Water and air",
-          "body": "The watershed is likely Town Creek to the Auglaize, the Maumee and Lake Erie, and is {basin}. Carbon from the new demand and generator emissions are {carbon}. Route and ring are illustrative."
+          "body": "The watershed is likely Town Creek to the Auglaize, the Maumee, and Lake Erie, and is {basin}. Carbon from the new demand and generator emissions are {carbon}. Route and ring are illustrative."
         }
       }
     },
@@ -187,12 +187,12 @@
   "frame0": {
     "eyebrow": "Where the Cloud Lands · Model 0 · The site · scale 1:2,000",
     "title": "QTS Van Wert, inside the fence",
-    "deck": "About {site_area_annexed|round} acres of farmland north of US 30, annexed by the City of Van Wert. QTS plans {buildings_planned}, and the regional grid operator, PJM, lists {load_need_2028} of new demand here by the end of 2028 and {load_need_2031} more by 2031. Its heat, backup generators and users are <b>not disclosed</b>.",
+    "deck": "About {site_area_annexed|round} acres of farmland north of US 30, annexed by the City of Van Wert. QTS plans {buildings_planned}, and the regional grid operator, PJM, lists {load_need_2028} of new demand here by the end of 2028 and {load_need_2031} more by 2031. Its heat, backup generators, and users are <b>not disclosed</b>.",
     "moment": "Stage 3 of 5 · Construction · facts as of {as_of}",
     "labels": {
       "boundary": {
         "title": "The site",
-        "body": "{site_area_annexed} annexed {annexation_date} from Ridge and Hoaglin Townships, inside a frame of US 30, the township line, US 224 and Mendon Rd ({site_frame_area}). Property lines are not mapped."
+        "body": "{site_area_annexed} annexed {annexation_date} from Ridge and Hoaglin Townships, inside a frame of US 30, the township line, US 224, and Mendon Rd ({site_frame_area}). Property lines are not mapped."
       },
       "grading": {
         "title": "Digging underway",
@@ -212,7 +212,7 @@
       },
       "heat": {
         "title": "Heat out",
-        "body": "The plan shows equipment rows along each building. Their contents, heat output and backup generators are not disclosed."
+        "body": "The plan shows equipment rows along each building. Their contents, heat output, and backup generators are not disclosed."
       },
       "compute": {
         "title": "Computing out",
@@ -230,7 +230,7 @@
       "name": "Model 0 · The site",
       "scale": "1:2,000"
     },
-    "schematicNote": "Roads, creeks and ponds from Census TIGER/Line 2025, true to scale at 1:2,000. Buildings, substations and stormwater ponds are traced from the site plan onto the measured roads, accurate to tens of meters. Heights are not in the plan and are illustrative. Property lines are not mapped. The digging placed under the first phase, the equipment rows and the routes of the power line and water pipe are illustrative. Trees show the look of the land only.",
+    "schematicNote": "Roads, creeks, and ponds from Census TIGER/Line 2025, true to scale at 1:2,000. Buildings, substations, and stormwater ponds are traced from the site plan onto the measured roads, accurate to tens of meters. Heights are not in the plan and are illustrative. Property lines are not mapped. The digging placed under the first phase, the equipment rows, and the routes of the power line and water pipe are illustrative. Trees show the look of the land only.",
     "places": {
       "us30": "US 30",
       "stripe": "Stripe Rd",
@@ -277,7 +277,7 @@
       "name": "Model 1 · The town",
       "scale": "1:20,000"
     },
-    "schematicNote": "City limits, townships, school districts, roads and water from Census TIGER/Line 2025. Legal boundaries date from January 1, 2025, so the city line comes before the May 2026 annexation. Roads and creeks are drawn wider than life. The 684 acres are a dashed circle of the true area, because the outline and exact spot are not mapped. The petition ring stands for the whole city. Flags mark votes, solid when decided and dashed when still to come, and where they stand is illustrative. The land rises and falls only {relief_plate1} across the model, under 1.5 mm at this scale, so it is drawn flat.",
+    "schematicNote": "City limits, townships, school districts, roads, and water from Census TIGER/Line 2025. Legal boundaries date from January 1, 2025, so the city line comes before the May 2026 annexation. Roads and creeks are drawn wider than life. The 684 acres are a dashed circle of the true area, because the outline and exact spot are not mapped. The petition ring stands for the whole city. Flags mark votes, solid when decided and dashed when still to come, and where they stand is illustrative. The land rises and falls only {relief_plate1} across the model, under 1.5 mm at this scale, so it is drawn flat.",
     "places": {
       "vanwert": "Van Wert",
       "us30": "US 30",
@@ -336,11 +336,11 @@
   "frame3": {
     "eyebrow": "Where the Cloud Lands · Model 3 · The shared grid and water · scale 1:1,000,000",
     "title": "Costs pool across the region",
-    "deck": "The grid work arrives as one {pjm_package_cost} package from PJM, shared by Van Wert, Lima, Findlay and a power line built in 1955. Who pays for it is <b>not disclosed</b>, and the watershed and the air basin are not confirmed.",
+    "deck": "The grid work arrives as one {pjm_package_cost} package from PJM, shared by Van Wert, Lima, Findlay, and a power line built in 1955. Who pays for it is <b>not disclosed</b>, and the watershed and the air basin are not confirmed.",
     "labels": {
       "package": {
         "title": "One package, four needs",
-        "body": "The plan from AEP, the local utility, in PJM's December 1 review costs {pjm_package_cost}. It is due in service {pjm_in_service} and is still being scoped. It also serves Lima, Findlay and the rebuild of the East Lima–Sorenson line, so it is not Van Wert's cost alone."
+        "body": "The plan from AEP, the local utility, in PJM's December 1 review costs {pjm_package_cost}. It is due in service {pjm_in_service} and is still being scoped. It also serves Lima, Findlay, and the rebuild of the East Lima–Sorenson line, so it is not Van Wert's cost alone."
       },
       "loads": {
         "title": "New demand",
@@ -352,7 +352,7 @@
       },
       "basin": {
         "title": "Watershed",
-        "body": "Likely Town Creek to the Auglaize, the Maumee and Lake Erie. The receiving watershed is {basin}, so the route is drawn dashed."
+        "body": "Likely Town Creek to the Auglaize, the Maumee, and Lake Erie. The receiving watershed is {basin}, so the route is drawn dashed."
       },
       "airshed": {
         "title": "Air, northwest Ohio",
@@ -393,7 +393,7 @@
   "frame4": {
     "eyebrow": "Where the Cloud Lands · Model 4 · The rules · scale 1:5,000,000",
     "title": "The rules that set the pace",
-    "deck": "Over Ohio, a utility rate rule, a paused tax break, a bill to cut it and a siting board still to rule stack up like sheets. Federal rules are <b>not yet in the case file</b>.",
+    "deck": "Over Ohio, a utility rate rule, a paused tax break, a bill to cut it, and a siting board still to rule stack up like sheets. Federal rules are <b>not yet in the case file</b>.",
     "labels": {
       "puco": {
         "title": "Data center rate rule",
@@ -413,7 +413,7 @@
       },
       "federal": {
         "title": "Federal rules",
-        "body": "Federal grid hookup rules, PJM planning rules and chip trade are {federal_rules}. On-site gas power is {btm_gas}."
+        "body": "Federal grid hookup rules, PJM planning rules, and chip trade are {federal_rules}. On-site gas power is {btm_gas}."
       }
     },
     "places": {
@@ -426,18 +426,18 @@
         "Pr4",
         "Pr6"
       ],
-      "body": "At Van Wert, neither pattern shows yet. No on-site gas is on record, and no case at the utility commission, the siting board or a court is in the case file. The rules mattered through timing instead. QTS announced two days after the tax break was paused."
+      "body": "At Van Wert, neither pattern shows yet. No on-site gas is on record, and no case at the utility commission, the siting board, or a court is in the case file. The rules mattered through timing instead. QTS announced two days after the tax break was paused."
     },
     "plinth": {
       "name": "Model 4 · The rules",
       "scale": "1:5,000,000"
     },
-    "schematicNote": "A diagram placed on a map. The lower 48 states from us-atlas. The rule sheets are Ohio's outline enlarged 1.3 times and stacked over the state, and their size and spacing are not data. Each sheet is drawn by how well it is known, solid when on the record, pale when planned and dashed when not in the case file. The dashed national edge stands for federal rules."
+    "schematicNote": "A diagram placed on a map. The lower 48 states from us-atlas. The rule sheets are Ohio's outline enlarged 1.3 times and stacked over the state, and their size and spacing are not data. Each sheet is drawn by how well it is known, solid when on the record, pale when planned, and dashed when not in the case file. The dashed national edge stands for federal rules."
   },
   "frame5": {
     "eyebrow": "Where the Cloud Lands · Model 5 · The planet · scale 1:40,000,000",
     "title": "Where the biggest flows go unrecorded",
-    "deck": "At the scale of the whole Earth, computing leaves and carbon rises. Who uses it, the chips, the fuel and the carbon are all <b>not disclosed</b>.",
+    "deck": "At the scale of the whole Earth, computing leaves and carbon rises. Who uses it, the chips, the fuel, and the carbon are all <b>not disclosed</b>.",
     "labels": {
       "compute": {
         "title": "Computing out",
@@ -468,7 +468,7 @@
       "props": [
         "EXT"
       ],
-      "body": "At Van Wert the record thins as the scale grows. The deed is public at the fence, but the user, the chips, the fuel and the carbon are not. Each gap is a finding. The scale that feels the widest effects has the thinnest public record."
+      "body": "At Van Wert the record thins as the scale grows. The deed is public at the fence, but the user, the chips, the fuel, and the carbon are not. Each gap is a finding. The scale that feels the widest effects has the thinnest public record."
     },
     "plinth": {
       "name": "Model 5 · The planet",
@@ -487,7 +487,7 @@
       },
       "balancing": {
         "title": "Pushback cycle",
-        "body": "Costs, opposition, new rules. Neighbors raised water, noise and light, and a citizen effort to ban data centers on heavy industrial land fell short, {petition_valid} of {petition_needed}."
+        "body": "Costs, opposition, new rules. Neighbors raised water, noise, and light, and a citizen effort to ban data centers on heavy industrial land fell short, {petition_valid} of {petition_needed}."
       }
     },
     "places": {
@@ -524,6 +524,6 @@
   },
   "method": {
     "title": "How this was made",
-    "body": "This piece reads the project through the Sociospatial Throughput Framework (STF), a working framework I built. It combines operational landscapes (Brenner and Katsikis 2020) and geometabolic escalation (Brenner and Ghosh 2025), the sociospatial perspective and the multicentered metropolitan region (Gottdiener 1985), the second circuit of capital (Lefebvre 1970; Harvey 1978), and the megaregion (Gottmann 1961). The facts come from deeds, filings, permits and local reporting gathered in the Van Wert case profile, as of {as_of}. Tap any fact on screen for how well it is known, its source and its date. Sources follow Chicago author-date style, and the full list is below. The site and town models are measured drawings from Census map files. The buildings on the site model are traced from a site plan onto those roads, accurate to tens of meters, and their heights are illustrative. The region and grid models are maps, and the rules and planet models are diagrams placed on a map. Anything dated after the case file is drawn as planned. Facts and interpretation are kept apart. Facts sit in white cards, and my readings sit in cards marked Interpretation, with the question they answer."
+    "body": "This piece reads the project through the Sociospatial Throughput Framework (STF), a working framework I built. It combines operational landscapes (Brenner and Katsikis 2020) and geometabolic escalation (Brenner and Ghosh 2025), the sociospatial perspective and the multicentered metropolitan region (Gottdiener 1985), the second circuit of capital (Lefebvre 1970; Harvey 1978), and the megaregion (Gottmann 1961). The facts come from deeds, filings, permits, and local reporting gathered in the Van Wert case profile, as of {as_of}. Tap any fact on screen for how well it is known, its source, and its date. Sources follow Chicago author-date style, and the full list is below. The site and town models are measured drawings from Census map files. The buildings on the site model are traced from a site plan onto those roads, accurate to tens of meters, and their heights are illustrative. The region and grid models are maps, and the rules and planet models are diagrams placed on a map. Anything dated after the case file is drawn as planned. Facts and interpretation are kept apart. Facts sit in white cards, and my readings sit in cards marked Interpretation, with the question they answer."
   }
 }

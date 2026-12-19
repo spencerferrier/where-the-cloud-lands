@@ -71,11 +71,11 @@
     },
     "Pr3": {
       "name": "Question 3. Who gets the money, and who pays the costs?",
-      "claim": "The money tends to stay in the town that approved the project. Heat, pollution and higher power bills spread across a whole region that no single government runs. Fights follow that gap more than the harm itself."
+      "claim": "The money tends to stay in the town that approved the project. Heat, pollution, and higher power bills spread across a whole region that no single government runs. Fights follow that gap more than the harm itself."
     },
     "Pr4": {
       "name": "Question 4. Why does speed favor fossil fuel?",
-      "claim": "The race to build fast favors the quickest power on hand, such as gas turbines, temporary tents and older coal plants kept running. A business sold as weightless ends up burning more fuel."
+      "claim": "The race to build fast favors the quickest power on hand, such as gas turbines, temporary tents, and older coal plants kept running. A business sold as weightless ends up burning more fuel."
     },
     "Pr5": {
       "name": "Question 5. What does it mean to the neighbors?",
@@ -83,15 +83,15 @@
     },
     "Pr6": {
       "name": "Question 6. Where does the fight go next?",
-      "claim": "No government covers the whole region a data center affects, so opponents move from the zoning board to the utility commission, to state lawmakers and to the courts."
+      "claim": "No government covers the whole region a data center affects, so opponents move from the zoning board to the utility commission, to state lawmakers, and to the courts."
     },
     "Pr7": {
       "name": "Question 7. Which way will it go?",
-      "claim": "Two cycles pull in opposite directions. A growth cycle builds on itself, from tax breaks to construction, a bigger tax base and local cheering. A pushback cycle runs from burdens to opposition, new rules and projects moving away."
+      "claim": "Two cycles pull in opposite directions. A growth cycle builds on itself, from tax breaks to construction, a bigger tax base, and local cheering. A pushback cycle runs from burdens to opposition, new rules, and projects moving away."
     },
     "EXT": {
       "name": "What escapes the fence?",
-      "claim": "What leaves the site lands beyond the town that approved it. Heat goes into the air, carbon to the whole planet and grid costs to everyone who pays the same utility."
+      "claim": "What leaves the site lands beyond the town that approved it. Heat goes into the air, carbon to the whole planet, and grid costs to everyone who pays the same utility."
     }
   },
   "references": [
@@ -187,15 +187,15 @@
         "lands": "The shared grid"
       },
       "W": {
-        "def": "Gallons, where they come from and how the cooling works, including water used at power plants.",
+        "def": "Gallons, where they come from, and how the cooling works, including water used at power plants.",
         "lands": "The shared watershed"
       },
       "M": {
-        "def": "Chips, steel, copper, transformers and diesel. The world's supply chain arriving by truck.",
+        "def": "Chips, steel, copper, transformers, and diesel. The world's supply chain arriving by truck.",
         "lands": "The planet"
       },
       "L": {
-        "def": "Farmland turned over, construction crews and the small staff that stays.",
+        "def": "Farmland turned over, construction crews, and the small staff that stays.",
         "lands": "The town and the region"
       },
       "H": {
@@ -215,22 +215,22 @@
         "lands": "The planet"
       },
       "R": {
-        "def": "Tax breaks, payments in place of taxes, wages and rising land prices. The money that stays somewhere.",
+        "def": "Tax breaks, payments in place of taxes, wages, and rising land prices. The money that stays somewhere.",
         "lands": "The town, if its deal can hold it, or distant shareholders"
       },
       "S": {
-        "def": "What the building means to people nearby, as progress, as a threat or as nothing at all.",
+        "def": "What the building means to people nearby, as progress, as a threat, or as nothing at all.",
         "lands": "The town"
       },
       "P": {
-        "def": "How people respond, from consent to bans, ballot measures and lawsuits. It shapes everything else.",
+        "def": "How people respond, from consent to bans, ballot measures, and lawsuits. It shapes everything else.",
         "lands": "The town first, then higher up (Question 6)"
       }
     },
     "nodeFunction": {
       "title": "The recipe for computing",
-      "formula": "Computing ← power, water, materials, money, land and workers",
-      "def": "Computing is a product with a material recipe. The same process makes four different geographies. Computing goes worldwide. Heat, pollution and higher bills spread across the region. The money splits. Meaning and the fight over it stay local."
+      "formula": "Computing ← power, water, materials, money, land, and workers",
+      "def": "Computing is a product with a material recipe. The same process makes four different geographies. Computing goes worldwide. Heat, pollution, and higher bills spread across the region. The money splits. Meaning and the fight over it stay local."
     },
     "scalesTitle": "Six scales, one inside the next",
     "scales": [
@@ -243,7 +243,7 @@
       {
         "sym": "1",
         "name": "The town",
-        "role": "Zoning, tax deals, services and what the place means. Where local boosters work and where neighbors feel the change.",
+        "role": "Zoning, tax deals, services, and what the place means. Where local boosters work and where neighbors feel the change.",
         "plate": "Model 1 · 1:20,000"
       },
       {
@@ -255,13 +255,13 @@
       {
         "sym": "3",
         "name": "The shared grid and water",
-        "role": "The power grid, watershed and air that many places share. Costs pool here, but no single government covers this scale.",
+        "role": "The power grid, watershed, and air that many places share. Costs pool here, but no single government covers this scale.",
         "plate": "Model 3 · 1:1,000,000"
       },
       {
         "sym": "4",
         "name": "The rules",
-        "role": "Tax law, grid hookup rules, siting law and trade policy. They set the pace and the menu of tax breaks.",
+        "role": "Tax law, grid hookup rules, siting law, and trade policy. They set the pace and the menu of tax breaks.",
         "plate": "Model 4 · 1:5,000,000"
       },
       {
@@ -280,7 +280,7 @@
     "title": "Where the Cloud Lands",
     "search": "The index of Where the Cloud Lands. AI data centers grouped by type, each followed from its fence line out to the whole planet in six scale models on one table.",
     "eyebrow": "AI data centers, from the site to the planet",
-    "dek": "Each story follows one AI data center from its fence line out to the whole planet, in six scale models on one table. The sites are grouped by type, using three things a scale model can show, the buildings, how they are cooled and where their power comes from.",
+    "dek": "Each story follows one AI data center from its fence line out to the whole planet, in six scale models on one table. The sites are grouped by type, using three things a scale model can show, the buildings, how they are cooled, and where their power comes from.",
     "typesTitle": "Types of data center",
     "typesNote": "Type A is the template, built from the Van Wert story. Type B has been checked against the New Albany research. The descriptions of Types C to G are working descriptions, to be checked when each site is researched.",
     "labels": {

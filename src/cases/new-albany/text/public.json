@@ -6,7 +6,7 @@
  },
  "intro": {
   "eyebrow": "Where the Cloud Lands · Meta Prometheus, New Albany, Ohio",
-  "title": "Halls, Tents and Turbines Across a Business Park",
+  "title": "Halls, Tents, and Turbines Across a Business Park",
   "dek": "One AI computer cluster, spread across a business park in buildings and tents and fed by its own gas power plants, followed from the fence out to the planet in six scale models on one table."
  },
  "ui": {
@@ -87,7 +87,7 @@
   "s4": {
    "kicker": "Close-up · one tent, one rack · 1:50",
    "title": "Power becomes computing and heat",
-   "body": "Inside one tent, electricity and cooling meet chips and money. Computing is made like any product, from a recipe of power, water, materials, money, land and workers. Meta describes the tents and the racks, so both are drawn as Meta's claims, with an outline over a see-through fill. Meta has <b>not disclosed</b> how much power they use.",
+   "body": "Inside one tent, electricity and cooling meet chips and money. Computing is made like any product, from a recipe of power, water, materials, money, land, and workers. Meta describes the tents and the racks, so both are drawn as Meta's claims, with an outline over a see-through fill. Meta has <b>not disclosed</b> how much power they use.",
    "callouts": {
     "rack": {
      "title": "Racks and chips",
@@ -150,7 +150,7 @@
   },
   "s6": {
    "title": "Who the deal runs through",
-   "body": "The City of New Albany gives Meta a {abatement} property tax break, the same terms it gives Google, QTS, EdgeConneX and Microsoft. In return it collects data center fees under a minimum payment formula, {city_dc_revenue} in 2024, {city_dc_share} of its general fund. The Licking Heights schools receive {licking_heights} a year. The agreements themselves are <b>not in the case file</b>.",
+   "body": "The City of New Albany gives Meta a {abatement} property tax break, the same terms it gives Google, QTS, EdgeConneX, and Microsoft. In return it collects data center fees under a minimum payment formula, {city_dc_revenue} in 2024, {city_dc_share} of its general fund. The Licking Heights schools receive {licking_heights} a year. The agreements themselves are <b>not in the case file</b>.",
    "callouts": {
     "site": {
      "title": "The tax break",
@@ -232,7 +232,7 @@
  "frame0": {
   "eyebrow": "Where the Cloud Lands · Model 0 · The site · scale 1:2,000",
   "title": "Meta Prometheus, the southern end",
-  "deck": "Meta's buildings and tents and the Socrates South gas plant, inside {node_mapped_area} of mapped sites in the New Albany International Business Park. Epoch AI estimates the computers across Prometheus draw {epoch_it_nov26}. Meta's own power use, water use and heat are <b>not disclosed</b>.",
+  "deck": "Meta's buildings and tents and the Socrates South gas plant, inside {node_mapped_area} of mapped sites in the New Albany International Business Park. Epoch AI estimates the computers across Prometheus draw {epoch_it_nov26}. Meta's own power use, water use, and heat are <b>not disclosed</b>.",
   "moment": "Stage 4 of 5 · Running, still under construction · facts as of {as_of}",
   "labels": {
    "boundary": {
@@ -283,7 +283,7 @@
    "name": "Model 0 · The site",
    "scale": "1:2,000"
   },
-  "schematicNote": "Roads and creeks from Census TIGER/Line 2025, true to scale at 1:2,000. Building outlines, Meta's site outlines, substations and power lines are as mapped in OpenStreetMap, accurate to a few meters, and the lines are drawn at an illustrative height. The plant stands at its EPA registry point, with its area from the siting board filing and an illustrative layout. Tents follow Epoch AI's count, in illustrative positions and sizes. Building heights are illustrative. Other companies' buildings are drawn plain, for context. Property lines are not mapped. The routes of the power feed and gas pipe are illustrative. Trees show the look of the land only.",
+  "schematicNote": "Roads and creeks from Census TIGER/Line 2025, true to scale at 1:2,000. Building outlines, Meta's site outlines, substations, and power lines are as mapped in OpenStreetMap, accurate to a few meters, and the lines are drawn at an illustrative height. The plant stands at its EPA registry point, with its area from the siting board filing and an illustrative layout. Tents follow Epoch AI's count, in illustrative positions and sizes. Building heights are illustrative. Other companies' buildings are drawn plain, for context. Property lines are not mapped. The routes of the power feed and gas pipe are illustrative. Trees show the look of the land only.",
   "places": {
    "beech": "Beech Rd SW",
    "morse": "Morse Rd SW",
@@ -308,7 +308,7 @@
    "name": "Model 1 · The town",
    "scale": "1:20,000"
   },
-  "schematicNote": "City, village, township and school district lines, roads and water from Census TIGER/Line 2025. Legal boundaries date from January 1, 2025, so later annexations are not shown. Meta's sites and the Intel site are as mapped in OpenStreetMap. The plants stand at their EPA registry points, and their size is illustrative. The northern tents are placed for illustration beside Socrates North, inside a dashed ring, because where they stand is not mapped. The Green Chapel route is not mapped and is drawn dashed. Flags mark votes and hearings, solid when held and dashed when not in the case file, and each stands for the township or city as a whole. Roads and creeks are drawn wider than life. The land rises and falls {relief_plate1} across the model, about 6 mm at this scale, and it is drawn flat.",
+  "schematicNote": "City, village, township, and school district lines, roads, and water from Census TIGER/Line 2025. Legal boundaries date from January 1, 2025, so later annexations are not shown. Meta's sites and the Intel site are as mapped in OpenStreetMap. The plants stand at their EPA registry points, and their size is illustrative. The northern tents are placed for illustration beside Socrates North, inside a dashed ring, because where they stand is not mapped. The Green Chapel route is not mapped and is drawn dashed. Flags mark votes and hearings, solid when held and dashed when not in the case file, and each stands for the township or city as a whole. Roads and creeks are drawn wider than life. The land rises and falls {relief_plate1} across the model, about 6 mm at this scale, and it is drawn flat.",
   "places": {
    "newalbany": "New Albany",
    "sr161": "SR 161",
@@ -337,7 +337,7 @@
    },
    "bans": {
     "title": "Bans by vote",
-    "body": "Data centers of 25 MW or more banned in Sunbury ({ban_sunbury}), Pataskala ({ban_pataskala}) and Granville ({ban_granville}), unofficial results."
+    "body": "Data centers of 25 MW or more banned in Sunbury ({ban_sunbury}), Pataskala ({ban_pataskala}), and Granville ({ban_granville}), unofficial results."
    },
    "site": {
     "title": "A site at the metro edge",
@@ -421,7 +421,7 @@
  "frame4": {
   "eyebrow": "Where the Cloud Lands · Model 4 · The rules · scale 1:5,000,000",
   "title": "The rules that set the pace",
-  "deck": "Over Ohio, a utility rate rule, a law that eased on-site power plants, the siting board's gas plant cases, a paused tax break and a bill to cut it stack up like sheets. Federal rules are <b>not yet in the case file</b>.",
+  "deck": "Over Ohio, a utility rate rule, a law that eased on-site power plants, the siting board's gas plant cases, a paused tax break, and a bill to cut it stack up like sheets. Federal rules are <b>not yet in the case file</b>.",
   "labels": {
    "puco": {
     "title": "Data center rate rule",
@@ -458,18 +458,18 @@
     "Pr4",
     "Pr6"
    ],
-   "body": "Both patterns show at New Albany. The state helped open the fast way with House Bill 15, and the siting board approved plant after plant built to feed the site directly. The fight moved up in turn. It runs through the siting board's hearings, Ohio EPA permits, a rate rule appealed to the Ohio Supreme Court and a House committee, and sideways into nearby towns that changed their own rules by vote."
+   "body": "Both patterns show at New Albany. The state helped open the fast way with House Bill 15, and the siting board approved plant after plant built to feed the site directly. The fight moved up in turn. It runs through the siting board's hearings, Ohio EPA permits, a rate rule appealed to the Ohio Supreme Court, and a House committee, and sideways into nearby towns that changed their own rules by vote."
   },
   "plinth": {
    "name": "Model 4 · The rules",
    "scale": "1:5,000,000"
   },
-  "schematicNote": "A diagram placed on a map. The lower 48 states from us-atlas. The rule sheets are Ohio's outline enlarged 1.3 times and stacked over the state, and their size and spacing are not data. Each sheet is drawn by how well it is known, solid when on the record, pale when planned and dashed when not in the case file. The dashed national edge stands for federal rules."
+  "schematicNote": "A diagram placed on a map. The lower 48 states from us-atlas. The rule sheets are Ohio's outline enlarged 1.3 times and stacked over the state, and their size and spacing are not data. Each sheet is drawn by how well it is known, solid when on the record, pale when planned, and dashed when not in the case file. The dashed national edge stands for federal rules."
  },
  "frame5": {
   "eyebrow": "Where the Cloud Lands · Model 5 · The planet · scale 1:40,000,000",
   "title": "Gas in, computing and carbon out",
-  "deck": "At the scale of the whole Earth, gas and chips arrive, computing leaves and carbon rises. Epoch AI estimates the computing, and Williams discloses the money in its plants. Where the chips, the turbines and the gas come from, and the carbon, are <b>not disclosed</b>.",
+  "deck": "At the scale of the whole Earth, gas and chips arrive, computing leaves, and carbon rises. Epoch AI estimates the computing, and Williams discloses the money in its plants. Where the chips, the turbines, and the gas come from, and the carbon, are <b>not disclosed</b>.",
   "labels": {
    "compute": {
     "title": "Computing out",
@@ -542,7 +542,7 @@
    "props": [
     "Pr7"
    ],
-   "body": "Both cycles show at New Albany, and the growth cycle leads. Standard tax breaks, a city budget that leans on data center fees and a growing count of gas plants feed it. The pause on state tax breaks, House Bill 646, the town bans and the rate rule's minimum charge push back. Neo's move into Jersey Township may be the pushback sending projects elsewhere, or the growth cycle spreading."
+   "body": "Both cycles show at New Albany, and the growth cycle leads. Standard tax breaks, a city budget that leans on data center fees, and a growing count of gas plants feed it. The pause on state tax breaks, House Bill 646, the town bans, and the rate rule's minimum charge push back. Neo's move into Jersey Township may be the pushback sending projects elsewhere, or the growth cycle spreading."
   },
   "schematicNote": "A diagram. The rings stand for the six models and are evenly spaced, not to scale. Blue is what goes in, orange is costs that spread, gold is money, black is computing, and dashed lines are meaning and politics. The cycles are drawn as symbols, not measured flows.",
   "placesShort": {
@@ -556,6 +556,6 @@
  },
  "method": {
   "title": "How this was made",
-  "body": "This piece reads the project through the Sociospatial Throughput Framework (STF), a working framework I built. It combines operational landscapes (Brenner and Katsikis 2020) and geometabolic escalation (Brenner and Ghosh 2025), the sociospatial perspective and the multicentered metropolitan region (Gottdiener 1985), the second circuit of capital (Lefebvre 1970; Harvey 1978), and the megaregion (Gottmann 1961). The facts come from public records, company filings, outside estimates and local reporting gathered in the New Albany case profile, as of {as_of}. Tap any fact on screen for how well it is known, its source and its date. Public records came first. The EPA facility registry, Williams's quarterly report to the SEC and Epoch AI's data center files were read in full. State utility and siting board cases, Ohio EPA permits, PJM documents, the city's data center pages and Meta's engineering blog could not be opened while this was built, so facts from them were seen in search results, and each source line says so. Statements by Meta, Williams and AEP are marked as their claims. Epoch AI's estimates are marked approximate for past dates and drawn as planned for future ones. Where two sources disagree, both are given. Sources follow Chicago author-date style, and the full list is below. The site model is drawn from Census map files and OpenStreetMap, and its heights are illustrative. The town model is a measured drawing from Census map files. The region and grid models are maps, and the rules and planet models are diagrams placed on a map. Facts and interpretation are kept apart. Facts sit in white cards, and my readings sit in cards marked Interpretation, with the question they answer."
+  "body": "This piece reads the project through the Sociospatial Throughput Framework (STF), a working framework I built. It combines operational landscapes (Brenner and Katsikis 2020) and geometabolic escalation (Brenner and Ghosh 2025), the sociospatial perspective and the multicentered metropolitan region (Gottdiener 1985), the second circuit of capital (Lefebvre 1970; Harvey 1978), and the megaregion (Gottmann 1961). The facts come from public records, company filings, outside estimates, and local reporting gathered in the New Albany case profile, as of {as_of}. Tap any fact on screen for how well it is known, its source, and its date. Public records came first. The EPA facility registry, Williams's quarterly report to the SEC, and Epoch AI's data center files were read in full. State utility and siting board cases, Ohio EPA permits, PJM documents, the city's data center pages, and Meta's engineering blog could not be opened while this was built, so facts from them were seen in search results, and each source line says so. Statements by Meta, Williams, and AEP are marked as their claims. Epoch AI's estimates are marked approximate for past dates and drawn as planned for future ones. Where two sources disagree, both are given. Sources follow Chicago author-date style, and the full list is below. The site model is drawn from Census map files and OpenStreetMap, and its heights are illustrative. The town model is a measured drawing from Census map files. The region and grid models are maps, and the rules and planet models are diagrams placed on a map. Facts and interpretation are kept apart. Facts sit in white cards, and my readings sit in cards marked Interpretation, with the question they answer."
  }
 }
