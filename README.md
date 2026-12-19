@@ -8,7 +8,7 @@ A version with the full academic vocabulary lives in the separate repository **s
 
 ## What is here
 
-- `site/index.html` is the finished page, one self-contained file ready for GitHub Pages.
+- `site/index.html` is the finished page, one self-contained file. It is online at https://spencerferrier.github.io/where-the-cloud-lands/, published by the workflow in `.github/workflows/pages.yml` whenever `site/` changes.
 - `export/facebook/` holds the seven still images at 1080 x 1350, ready to post.
 - `src/text/public.json` holds every word on screen.
 - `src/data/van-wert.json` holds every fact, each with its source, its date and how well it is known.
