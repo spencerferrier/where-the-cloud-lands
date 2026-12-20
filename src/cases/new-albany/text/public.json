@@ -69,7 +69,7 @@
     },
     "plant": {
      "title": "Socrates South",
-     "body": "{socrates_south_mw} of gas power for the site alone, {socrates_south_turbines} counted by their stacks. In service {socrates_south_service}. The layout is illustrative."
+     "body": "{socrates_south_mw} of gas power for the site alone, in service {socrates_south_service}. Epoch AI counted {socrates_south_turbines} by March 2026. Ohio EPA's Plato South permit lists {plato_south_units}. The layout is illustrative."
     },
     "tents": {
      "title": "Tents",
@@ -144,7 +144,7 @@
     },
     "exhaust": {
      "title": "Exhaust",
-     "body": "Turbine exhaust is {exhaust_seen}. Allowed and actual emissions are {emissions}."
+     "body": "Turbine exhaust is {exhaust_seen}. The allowed nitrogen oxides from the Plato South units add up to {plato_south_nox}. Actual emissions are {emissions}."
     }
    }
   },
@@ -175,7 +175,7 @@
   },
   "s7": {
    "title": "Hearings beyond the host town",
-   "body": "No organized opposition inside New Albany is in the case file. The fight came where the costs land. At the Power Siting Board's local hearing on a fourth gas plant for the site, in Jersey Township, {hearing_against} opposed it and {hearing_for} spoke in support. To the north, {tents_north} wait on Socrates North and the Green Chapel hookup, which ends {green_chapel_end}.",
+   "body": "No organized opposition inside New Albany is in the case file. The fight came where the costs land. At the Power Siting Board's local hearing on a fourth gas plant for the site, in Jersey Township, {hearing_against} opposed it and {hearing_for} spoke in support. The board approved the plant, called Neo, {neo_vote} on {neo_approved}, and {neo_dissent}. To the north, {tents_north} wait on Socrates North and the Green Chapel hookup, which ends {green_chapel_end}.",
    "chart": {
     "title": "State siting board hearing, October 6, 2026",
     "bars": [
@@ -193,11 +193,11 @@
    "callouts": {
     "hearing": {
      "title": "Jersey Township",
-     "body": "{hearing_against} opposed and {hearing_for} in support. The plant, called Neo, is filed as {neo_opsb}."
+     "body": "{hearing_against} opposed and {hearing_for} in support. The plant, called Neo, {neo_opsb}, was approved {neo_vote} on {neo_approved}."
     },
     "council": {
      "title": "The city",
-     "body": "Council votes on Meta's agreements are {council_votes}. Organized opposition in New Albany is {local_opposition}."
+     "body": "Council votes on Meta's agreements are {council_votes}. Organized opposition in New Albany is {local_opposition}. The city has logged {noise_complaints} since 2015."
     },
     "north": {
      "title": "The northern tents",
@@ -216,7 +216,7 @@
    "callouts": {
     "commons": {
      "title": "Water and air",
-     "body": "The watershed is likely Blacklick and Big Walnut creeks to the Scioto and the Ohio, and is {basin}. Columbus is in {ozone} for ozone. Carbon is {carbon}. Route and ring are illustrative."
+     "body": "The watershed is likely Blacklick and Big Walnut creeks to the Scioto and the Ohio, and is {basin}. Sewage goes {sewer}. Columbus is in {ozone} for ozone, and Neo's draft permit allows up to {neo_nox} of nitrogen oxides."
     }
    }
   },
@@ -369,11 +369,11 @@
  "frame3": {
   "eyebrow": "Where the Cloud Lands · Model 3 · The shared grid and water · scale 1:1,000,000",
   "title": "Costs pool across the region",
-  "deck": "PJM, the regional grid operator, lists two new AEP hookups in New Albany, {delivery_429} and {delivery_244}, due {delivery_date}, and the Celtic station for {celtic_mw}. Who pays for the lines is <b>not disclosed</b>, and the watershed is not confirmed.",
+  "deck": "PJM, the regional grid operator, lists new AEP demand in New Albany for {delivery_date}, {delivery_429} at a new Corridor hookup, {delivery_curleys} more at the Curleys station, and {delivery_244} at a third hookup, and none names its customer. Who pays for the lines is <b>not disclosed</b>, and the watershed is not confirmed.",
   "labels": {
    "loads": {
     "title": "New demand on the shared grid",
-    "body": "Hookups of {delivery_429} and {delivery_244} by {delivery_date}, and Celtic for {celtic_mw}. Columns are drawn at 1 mm for every 10 MW."
+    "body": "Corridor {delivery_429}, Curleys {delivery_curleys} more, and a third hookup {delivery_244}, by {delivery_date}. Columns are drawn at 1 mm for every 10 MW."
    },
    "whopays": {
     "title": "Who pays",
@@ -381,11 +381,11 @@
    },
    "basin": {
     "title": "Watershed",
-    "body": "Likely Blacklick and Big Walnut creeks to the Scioto and the Ohio. The receiving watershed is {basin}."
+    "body": "Likely Blacklick and Big Walnut creeks to the Scioto and the Ohio. The receiving watershed is {basin}. Sewage goes {sewer}."
    },
    "airshed": {
     "title": "Air, Columbus area",
-    "body": "{ozone} for ozone. Carbon is {carbon}."
+    "body": "{ozone} for ozone. Neo's draft permit allows up to {neo_nox} of nitrogen oxides. Carbon is {carbon}."
    }
   },
   "places": {
@@ -421,7 +421,7 @@
  "frame4": {
   "eyebrow": "Where the Cloud Lands · Model 4 · The rules · scale 1:5,000,000",
   "title": "The rules that set the pace",
-  "deck": "Over Ohio, a utility rate rule, a law that eased on-site power plants, the siting board's gas plant cases, a paused tax break, and a bill to cut it stack up like sheets. Federal rules are <b>not yet in the case file</b>.",
+  "deck": "Over Ohio, a utility rate rule, a law that eased on-site power plants, the siting board's gas plant cases, a paused tax break, and a bill that cuts it and asks new sites to bring their own power stack up like sheets. In the federal rules, regulators have told PJM to write rules for plants beside data centers, and the rest is <b>not yet in the case file</b>.",
   "labels": {
    "puco": {
     "title": "Data center rate rule",
@@ -433,19 +433,19 @@
    },
    "opsb": {
     "title": "Power Siting Board",
-    "body": "Gas plant cases for the site: {opsb_cases}."
+    "body": "Gas plant cases for the site: {opsb_cases}. Socrates South was approved {socrates_south_approved}, Socrates North {socrates_north_approved}, and Neo {neo_approved}."
    },
    "dcste": {
     "title": "Sales tax break, paused",
-    "body": "New grants paused {dcste_pause}. Sidecat's tax break was {state_exemption}."
+    "body": "New grants paused {dcste_pause}. Sidecat's tax break was {state_exemption}, and Meta's statewide deal gives {state_agreement}."
    },
    "hb646": {
-    "title": "House Bill 646, pending",
-    "body": "Would cut new tax breaks from {hb646}."
+    "title": "House Bill 646, passed, not yet signed",
+    "body": "Cuts new tax breaks from {hb646}, and {hb646_power}. Sites already running are {hb646_existing}. The governor's action is {hb646_status}."
    },
    "federal": {
     "title": "Federal rules",
-    "body": "Federal and PJM rules for large new demand and chip trade are {federal_rules}."
+    "body": "A federal energy regulator's order of {ferc_order} told PJM to write rules for power plants beside data centers. Chip trade and the rest are {federal_rules}."
    }
   },
   "places": {
@@ -469,7 +469,7 @@
  "frame5": {
   "eyebrow": "Where the Cloud Lands · Model 5 · The planet · scale 1:40,000,000",
   "title": "Gas in, computing and carbon out",
-  "deck": "At the scale of the whole Earth, gas and chips arrive, computing leaves, and carbon rises. Epoch AI estimates the computing, and Williams discloses the money in its plants. Where the chips, the turbines, and the gas come from, and the carbon, are <b>not disclosed</b>.",
+  "deck": "At the scale of the whole Earth, gas and chips arrive, computing leaves, and carbon rises. Epoch AI estimates the computing, Williams discloses the money in its plants, and the makers say where they build these turbines and chips. Which factories built these ones, and the carbon from the gas, are <b>not disclosed</b>.",
   "labels": {
    "compute": {
     "title": "Computing out",
@@ -477,15 +477,15 @@
    },
    "carbon": {
     "title": "Carbon up",
-    "body": "Carbon from the plants and from the grid power is {carbon}."
+    "body": "Carbon from the plants and from the grid power is {carbon}. Neo's estimate when running flat out is {neo_ghg}."
    },
    "energy": {
     "title": "Gas in",
-    "body": "By the {pipeline}. Where the gas comes from before the pipeline is {gas_route}."
+    "body": "By the {pipeline}, whose Aristotle South line runs {aristotle_south} to a larger pipeline company, Eastern Gas Transmission and Storage. Where the gas comes from before that is {gas_route}."
    },
    "chips": {
-    "title": "Chips in",
-    "body": "{chips_epoch}. Where they come from is {chip_origin}."
+    "title": "Makers' factories",
+    "body": "Chips are made by {chip_makers}. Turbines and engines are made by {turbine_makers}. Which factories built the ones at Prometheus is {turbine_origin}."
    },
    "capital": {
     "title": "Money in",
@@ -500,7 +500,7 @@
    "props": [
     "EXT"
    ],
-   "body": "At New Albany the record is fuller at the scale of the planet than at Van Wert, but it comes from an outside estimator and a power company, not from Meta. Epoch counts the chips from satellite images, and Williams reports the money in the plants. Meta discloses neither its power use nor its water use. The carbon from the gas, the widest effect of all, has no public figure."
+   "body": "At New Albany the record is fuller at the scale of the planet than at Van Wert, but it comes from an outside estimator and a power company, not from Meta. Epoch counts the chips from satellite images, and Williams reports the money in the plants. Meta discloses neither its power use nor its water use. The carbon from the gas already burning, the widest effect of all, has no public figure."
   },
   "plinth": {
    "name": "Model 5 · The planet",
@@ -532,8 +532,8 @@
    "note0": "{node_mapped_area} mapped, tents and {socrates_mw} of gas",
    "note1": "{abatement} tax break, city fees {city_dc_revenue}",
    "note2": "{dist_columbus} to Columbus, bans nearby",
-   "note3": "hookups of {delivery_429} and {delivery_244}",
-   "note4": "{puco_min_demand} rate rule, HB 15, siting board cases",
+   "note3": "hookups of {delivery_429}, {delivery_curleys}, and {delivery_244}",
+   "note4": "{puco_min_demand} rate rule, HB 15, HB 646, siting board cases",
    "note5": "chips estimated, carbon not disclosed",
    "dOut": "to global networks"
   },
@@ -542,7 +542,7 @@
    "props": [
     "Pr7"
    ],
-   "body": "Both cycles show at New Albany, and the growth cycle leads. Standard tax breaks, a city budget that leans on data center fees, and a growing count of gas plants feed it. The pause on state tax breaks, House Bill 646, the town bans, and the rate rule's minimum charge push back. Neo's move into Jersey Township may be the pushback sending projects elsewhere, or the growth cycle spreading."
+   "body": "Both cycles show at New Albany, and the growth cycle leads. Standard tax breaks, a city budget that leans on data center fees, and a growing count of gas plants feed it. The pause on state tax breaks, House Bill 646's cut to new tax breaks, the town bans, and the rate rule's minimum charge push back. Neo's move into Jersey Township may be the pushback sending projects elsewhere, or the growth cycle spreading. The New Albany model is becoming state law. House Bill 646 asks new large data centers to bring their own power from plants built for them, which is how Socrates works, and spares sites already running unless they grow a lot (Ohio General Assembly 2026). What New Albany did one deal at a time, the state now sets as the path for everyone else."
   },
   "schematicNote": "A diagram. The rings stand for the six models and are evenly spaced, not to scale. Blue is what goes in, orange is costs that spread, gold is money, black is computing, and dashed lines are meaning and politics. The cycles are drawn as symbols, not measured flows.",
   "placesShort": {
@@ -556,6 +556,6 @@
  },
  "method": {
   "title": "How this was made",
-  "body": "This piece reads the project through the Sociospatial Throughput Framework (STF), a working framework I built. It combines operational landscapes (Brenner and Katsikis 2020) and geometabolic escalation (Brenner and Ghosh 2025), the sociospatial perspective and the multicentered metropolitan region (Gottdiener 1985), the second circuit of capital (Lefebvre 1970; Harvey 1978), and the megaregion (Gottmann 1961). The facts come from public records, company filings, outside estimates, and local reporting gathered in the New Albany case profile, as of {as_of}. Tap any fact on screen for how well it is known, its source, and its date. Public records came first. The EPA facility registry, Williams's quarterly report to the SEC, and Epoch AI's data center files were read in full. State utility and siting board cases, Ohio EPA permits, PJM documents, the city's data center pages, and Meta's engineering blog could not be opened while this was built, so facts from them were seen in search results, and each source line says so. Statements by Meta, Williams, and AEP are marked as their claims. Epoch AI's estimates are marked approximate for past dates and drawn as planned for future ones. Where two sources disagree, both are given. Sources follow Chicago author-date style, and the full list is below. The site model is drawn from Census map files and OpenStreetMap, and its heights are illustrative. The town model is a measured drawing from Census map files. The region and grid models are maps, and the rules and planet models are diagrams placed on a map. Facts and interpretation are kept apart. Facts sit in white cards, and my readings sit in cards marked Interpretation, with the question they answer."
+  "body": "This piece reads the project through the Sociospatial Throughput Framework (STF), a working framework I built. It combines operational landscapes (Brenner and Katsikis 2020) and geometabolic escalation (Brenner and Ghosh 2025), the sociospatial perspective and the multicentered metropolitan region (Gottdiener 1985), the second circuit of capital (Lefebvre 1970; Harvey 1978), and the megaregion (Gottmann 1961). The facts come from public records, company filings, outside estimates, and local reporting gathered in the New Albany case profile, as of {as_of}. Tap any fact on screen for how well it is known, its source, and its date. Public records came first. The EPA facility registry, Williams's quarterly report to the SEC, and Epoch AI's data center files were read in full. Later research read Ohio EPA's air permits, the text of House Bill 646, a PJM planning deck, Meta's engineering blog, and the city's data center pages. The state utility and siting board case files themselves could not be opened, so facts from them were seen in news releases or search results, and each source line says so. Statements by Meta, Williams, and AEP are marked as their claims. Epoch AI's estimates are marked approximate for past dates and drawn as planned for future ones. Where two sources disagree, both are given. Sources follow Chicago author-date style, and the full list is below. The site model is drawn from Census map files and OpenStreetMap, and its heights are illustrative. The town model is a measured drawing from Census map files. The region and grid models are maps, and the rules and planet models are diagrams placed on a map. Facts and interpretation are kept apart. Facts sit in white cards, and my readings sit in cards marked Interpretation, with the question they answer."
  }
 }
